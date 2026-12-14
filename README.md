@@ -17,9 +17,9 @@
 
 <p align="center"><a href="https://suratai.in/"><img src="images/1-home.png" alt="The SuratAI home page" width="820"></a></p>
 
-## What is SuratAI?
+## What is SuratAI (Surat AI)?
 
-[SuratAI](https://suratai.in/) puts many AI models in one chat app: GPT, Claude, Gemini, DeepSeek and more. There's no monthly subscription. You buy a pack from ₹10 by UPI and pay only for what you use.
+[SuratAI](https://suratai.in/) (also written [Surat AI](https://suratai.in/)) puts many AI models in one chat app: GPT, Claude, Gemini, DeepSeek and more. There's no monthly subscription. You buy a pack from ₹10 by UPI and pay only for what you use.
 
 - **Many models, one pack.** Pick the model for each question, right next to Send.
 - **Pay per use.** Packs from ₹10 (+18% GST), and they never expire.
